@@ -1,0 +1,212 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Urban cloud-AEY | Catálogo de Productos</title>
+    <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="header-container">
+            <div class="menu-icon" id="menuToggle">
+                <span>☰</span>
+            </div>
+            <div class="logo">
+                <h1>Urban cloud-AEY</h1>
+            </div>
+        </div>
+    </header>
+
+    <!-- Side Menu -->
+    <nav class="side-menu" id="sideMenu">
+        <div class="close-menu" id="closeMenu">✕</div>
+        <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#productos">Productos</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+        </ul>
+    </nav>
+    <div class="overlay" id="overlay"></div>
+
+    <!-- Banner -->
+    <section class="banner" id="inicio">
+        <div class="banner-content">
+            <h2>Bienvenidos a Urban cloud-AEY</h2>
+            <p>Descubre nuestra colección </p>
+        </div>
+    </section>
+
+    <!-- Shipping Zones -->
+    <section class="shipping-section">
+        <div class="container">
+            <h3>Calcula tu costo de envío (Mérida)</h3>
+            <div class="shipping-selector">
+                <label for="zoneSelect">Selecciona tu zona:</label>
+                <select id="zoneSelect">
+                    <option value="0" data-cost="0">Seleccionar...</option>
+                    <option value="centro" data-cost="20-40">Centro (20-40)</option>
+                    <option value="norte" data-cost="70-100">Norte ($70-100)</option>
+                    <option value="sur" data-cost="20">Sur ($20)</option>
+                    <option value="poniente" data-cost="40">Poniente ($40)</option>
+                </select>
+                <div class="shipping-result" id="shippingResult">
+                    Costo de envío: <span>$0</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Products Grid -->
+    <section class="products-section" id="productos">
+        <div class="container">
+            <h3 class="section-title">Nuestros Productos</h3>
+            <div class="products-grid">
+                <!-- Product 1 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto1.jpeg" alt="Producto 1" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+1'">
+                    </div>
+                    <div class="product-info">
+                        <h4>STRAWBERRY GRAPE</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="STRAWBERRY GRAPE">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 2 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto2.jpeg" alt="Producto 2" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+2'">
+                    </div>
+                    <div class="product-info">
+                        <h4>COOL MINT</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="COOL MINT">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 3 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto3.jpeg" alt="Producto 3" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+3'">
+                    </div>
+                    <div class="product-info">
+                        <h4>STRAWBERRY BURST</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="STRAWBERRY BURST">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 4 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto4.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>KIWI DRAGON BERRY</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="KIWI DRAGON BERRY">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 5 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto4.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>WATERMELON KIWI</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="WATERMELON KIWI">Comprar</button>
+                    </div>
+                </div>
+
+                 <!-- Product 6 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto4.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>STRAWBERRY BANANA</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="STRAWBERRY BANANA">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 7 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto1.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>PIÑA COLADA</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="PIÑA COLADA">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto3.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>PIÑA COLADA</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="PIÑA COLADA">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 8 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto1.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>PEACH MANGO</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="PEACH MANGO">Comprar</button>
+                    </div>
+                </div>
+
+                <!-- Product 9 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto3.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>WATERMELON CHILL</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="WATERMELON CHILL">Comprar</button>
+                    </div>
+                </div>
+
+                 <!-- Product 10 -->
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="img/producto4.jpeg" alt="Producto 4" onerror="this.src='https://via.placeholder.com/300x300?text=Producto+4'">
+                    </div>
+                    <div class="product-info">
+                        <h4>BLACK BLUE RAZZ</h4>
+                        <p class="price">$350.00</p>
+                        <button class="buy-btn" data-name="BLACK BLUE RAZZ">Comprar</button>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer / Contact -->
+    <footer id="contacto">
+        <div class="container">
+            <p>&copy; 2026 Urban cloud-AEY. Mérida, Yucatán.</p>
+            <p>Síguenos en nuestras redes sociales</p>
+        </div>
+    </footer>
+
+    <script src="js/script.js"></script>
+</body>
+</html>
